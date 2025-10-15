@@ -1,6 +1,6 @@
 # Netflix Data EDA
 
-This is a beginner level project for exploratory data analysis that includes somewhat tedious data wrangling followed by various analyses using `pandas` and `seaborn`.
+This is an exploratory data analysis project that includes somewhat tedious data wrangling followed by various analyses using `pandas` and `seaborn`.
 
 **Dataset** - https://www.kaggle.com/shivamb/netflix-shows (also included in the repo as `netflix.csv`)
 
